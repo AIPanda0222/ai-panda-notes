@@ -16,4 +16,6 @@ English: Practical, source-linked notes on AI tools, AI coding, and agent workfl
 
 文章经事实核查后逐步更新。每篇聚焦一个真实问题，说明使用条件、操作或验证步骤、适用范围以及来源。示意案例会明确标记；版本、额度和产品功能以对应官方说明为准。
 
+- 2026-12-24｜[Codex 换会话后，怎么让 AI 接着干活？](notes/2026-12-24-codex-session-handoff.md)
+
 本库仅收录面向公众的资料，不包含私人工作台数据、客户资料或账户凭据。
