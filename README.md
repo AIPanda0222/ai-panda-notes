@@ -18,5 +18,6 @@ English: Practical, source-linked notes on AI tools, AI coding, and agent workfl
 
 - 2026-12-24｜[Codex 换会话后，怎么让 AI 接着干活？](notes/2026-12-24-codex-session-handoff.md)
 - 2026-12-25｜[登记过的 Skill 为什么在 Codex 新会话里用不了？](notes/2026-12-25-codex-skill-discovery.md)
+- 2026-12-26｜[已经有自己的知识库，怎么安全接入 AI 工作台而不覆盖旧文件？](notes/2026-12-26-safe-workbench-integration.md)
 
 本库仅收录面向公众的资料，不包含私人工作台数据、客户资料或账户凭据。
