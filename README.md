@@ -22,5 +22,6 @@ English: Practical, source-linked notes on AI tools, AI coding, and agent workfl
 - 2026-12-27｜[怎么确认智能体真的读到了工作台文件？](notes/2026-12-27-verify-workbench-file-access.md)
 - 2026-12-28｜[只能聊天、访问不了文件时，怎么用 AI 工作台？](notes/2026-12-28-chat-only-workbench.md)
 - 2026-12-29｜[改了一处分项之后，怎么检查摘要和合计有没有一起更新？](notes/2026-12-29-check-totals-and-summaries.md)
+- 2026-12-30｜[想把自己的 AI 工作台公开分享给别人，怎么检查才不会漏掉隐私和密钥？](notes/2026-12-30-public-workbench-privacy-check.md)
 
 本库仅收录面向公众的资料，不包含私人工作台数据、客户资料或账户凭据。
