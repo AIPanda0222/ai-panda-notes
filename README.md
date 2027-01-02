@@ -25,5 +25,6 @@ English: Practical, source-linked notes on AI tools, AI coding, and agent workfl
 - 2026-12-30｜[想把自己的 AI 工作台公开分享给别人，怎么检查才不会漏掉隐私和密钥？](notes/2026-12-30-public-workbench-privacy-check.md)
 - 2026-12-31｜[Windows 台式机和笔记本怎么安全互通并双向同步指定目录？](notes/2026-12-31-windows-two-device-sync.md)
 - 2027-01-01｜[两台 Windows 加入专网后，怎么安全配置 OpenSSH 让 AI 远程执行命令？](notes/2027-01-01-windows-agent-ssh.md)
+- 2027-01-02｜[两台电脑都显示同步完成，为什么还不能直接发布？](notes/2027-01-02-sync-is-not-release-approval.md)
 
 本库仅收录面向公众的资料，不包含私人工作台数据、客户资料或账户凭据。
